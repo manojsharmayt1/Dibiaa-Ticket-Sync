@@ -4,6 +4,7 @@ Changes
 - Adds a Ticket Type column after Close Reason and before Transcript.
 - Reads only these ticket role mentions: @Support Team, @HR Support Team, and @Maintenance Ticket.
 - Writes the ticket type to Google Sheets as soon as the bot scans a new or active ticket channel, then updates it again when the ticket closes.
+- Scans transcript and ticket-log channels for close events, and retries a close update if Google Sheets does not confirm it.
 - Does not derive Ticket Type from the Department field or the generic embed heading.
 - Restores helper functions referenced by the supplied bot source so ticket scanning can identify ticket IDs, embed fields, and user mentions.
 
